@@ -2,8 +2,6 @@
 
 An animated routine tracker using ESP32 and ILI9341 TFT display with GIF animations for different activities. Perfect for keeping track of your daily exam schedule!
 
-![Project Image](https://github.com/yourusername/exam-routine-display/blob/main/images/display.jpg)
-
 ## Features ✨
 
 - **Animated GIF Display** - Shows custom animations for study, eating, and relaxing
